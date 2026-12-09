@@ -16,3 +16,6 @@ wheels/
 # Test
 .pytest_cache
 .env
+
+# Agent
+CLAUDE.md
